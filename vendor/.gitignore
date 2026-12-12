@@ -1,0 +1,21 @@
+
+# Environment and sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Local configuration containing credentials
+config/config.local.php
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local database storage
+*.sqlite
+*.db
